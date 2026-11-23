@@ -1,5 +1,7 @@
 from pathlib import Path
 import json,re,copy,subprocess
+import utils.transport
+import utils.session
 root=Path('.')
 p=root/'docs/openapi.json';spec=json.loads(p.read_text(encoding='utf-8'))
 spec['info']={'title':'EventOre Platform Avance 4','version':'1.3.0','description':'Ocho servicios con MySQL 8.4 independiente: Identity, Traceability, Logistics, Processing, Jewelry, Certification, Devices y Reporting. La cookie se obtiene mediante login. Los reportes de dispositivos usan Bearer propio. Los comandos conservan operationId y cuerpo ante fallos sin confirmación. Los ejemplos son datos de prueba, no credenciales.'}
